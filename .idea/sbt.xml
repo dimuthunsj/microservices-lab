@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaSbtSettings">
+    <option name="customLauncherPath" value="$PROJECT_DIR$/../../Tools/sbt/bin/sbt-launch.jar" />
+    <option name="customVMPath" value="C:/java/amazon_corretto/java8/jdk1.8.0_382" />
+  </component>
+</project>

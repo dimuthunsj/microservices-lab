@@ -1,0 +1,7 @@
+com\uae\interviewlab\inventory\InventoryServiceApplication.class
+com\uae\interviewlab\inventory\service\ProductNotFoundException.class
+com\uae\interviewlab\inventory\dto\ApiErrorResponse.class
+com\uae\interviewlab\inventory\controller\InventoryController.class
+com\uae\interviewlab\inventory\service\InventoryService.class
+com\uae\interviewlab\inventory\controller\InventoryExceptionHandler.class
+com\uae\interviewlab\inventory\dto\InventoryResponse.class

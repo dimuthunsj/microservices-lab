@@ -1,0 +1,15 @@
+com\uae\interviewlab\order\exception\InventoryServiceUnavailableException.class
+com\uae\interviewlab\order\client\InventoryClient.class
+com\uae\interviewlab\order\controller\OrderExceptionHandler.class
+com\uae\interviewlab\order\exception\ProductUnavailableException.class
+com\uae\interviewlab\order\dto\OrderStatus.class
+com\uae\interviewlab\order\exception\ProductNotFoundException.class
+com\uae\interviewlab\order\config\InventoryClientConfiguration.class
+com\uae\interviewlab\order\dto\ApiErrorResponse.class
+com\uae\interviewlab\order\dto\OrderResponse.class
+com\uae\interviewlab\order\service\OrderService.class
+com\uae\interviewlab\order\dto\CreateOrderRequest.class
+com\uae\interviewlab\order\controller\OrderController.class
+com\uae\interviewlab\order\exception\InsufficientInventoryException.class
+com\uae\interviewlab\order\dto\InventoryResponse.class
+com\uae\interviewlab\order\OrderServiceApplication.class

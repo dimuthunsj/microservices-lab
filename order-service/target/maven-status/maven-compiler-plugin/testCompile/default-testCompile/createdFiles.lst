@@ -1,0 +1,3 @@
+com\uae\interviewlab\order\service\OrderServiceTest.class
+com\uae\interviewlab\order\client\InventoryClientTest.class
+com\uae\interviewlab\order\controller\OrderControllerTest.class

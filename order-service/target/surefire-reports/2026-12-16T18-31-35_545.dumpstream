@@ -1,0 +1,5 @@
+# Created at 2026-12-16T18:31:35.755
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Development\SelfDev\uae-microservices-interview-lab\order-service\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

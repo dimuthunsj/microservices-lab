@@ -1,0 +1,15 @@
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\client\InventoryClient.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\config\InventoryClientConfiguration.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\controller\OrderController.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\controller\OrderExceptionHandler.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\dto\ApiErrorResponse.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\dto\CreateOrderRequest.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\dto\InventoryResponse.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\dto\OrderResponse.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\dto\OrderStatus.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\exception\InsufficientInventoryException.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\exception\InventoryServiceUnavailableException.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\exception\ProductNotFoundException.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\exception\ProductUnavailableException.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\OrderServiceApplication.java
+D:\Development\SelfDev\uae-microservices-interview-lab\order-service\src\main\java\com\uae\interviewlab\order\service\OrderService.java
